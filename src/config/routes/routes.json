@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/login",
+    "component": "Login",
+    "label": "Masuk",
+    "protected": false,
+    "role": null
+  },
+  {
+    "path": "/dashboard",
+    "component": "Dashboard",
+    "label": "Beranda Siswa",
+    "protected": true,
+    "role": "siswa"
+  },
+  {
+    "path": "/admin",
+    "component": "AdminPanel",
+    "label": "Panel Admin",
+    "protected": true,
+    "role": "admin"
+  },
+  {
+    "path": "/unauthorized",
+    "component": "Unauthorized",
+    "label": "Tidak Diizinkan",
+    "protected": false,
+    "role": null
+  }
+]
